@@ -1,0 +1,11 @@
+name: My first pipeline
+
+on: workflow_dispatch
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: say hello
+        run: echo "dataplatfomr ci ready"

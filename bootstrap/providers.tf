@@ -1,6 +1,5 @@
 provider "aws" {
-  region = "us-east-1"
-
+  region = "ap-south-1"
   default_tags {
     tags = {
       project = "aws-data-platform",

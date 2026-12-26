@@ -3,7 +3,7 @@
 terraform {
   backend "s3" {
     bucket       = "aws-data-platform-tfstate-saidakbarusmanovv"
-    key          = "bootstrap/terraform.tfstate"
+    key          = "lake/terraform.tfstate"
     region       = "ap-south-1"
     use_lockfile = true
   }

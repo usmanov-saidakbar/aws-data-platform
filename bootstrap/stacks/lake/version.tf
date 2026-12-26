@@ -1,3 +1,4 @@
+# terraform and provider version requirements, whcih software versions do we use
 terraform {
   required_version = ">=1.10.0"
 

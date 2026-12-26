@@ -1,7 +1,7 @@
 data "aws_caller_identity" "current_account" {}
 
 resource "aws_s3_bucket" "storage_buckets" {
-  for_each = toset(["data-storage", "query_results", "job-files"])
+  for_each = toset(["data-storage", "query-results", "job-files"])
 
   bucket = "aws-data-platform-${data.aws_caller_identity.current_account.account_id}-${each.key}"
 
